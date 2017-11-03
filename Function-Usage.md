@@ -33,6 +33,7 @@ void Dbg::SetExceptionMode(BOOLEAN lExceptionMode)
 ```
 
 Sets the exception mode, meaning that breakpoints will have the configurations set by the specified mode.
+
 *Constants* ***>***
  
 * ***IMMEDIATE_EXCEPTION*** "Exceptions that modify a specified virtual address and break at that location"
