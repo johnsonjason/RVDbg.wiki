@@ -27,3 +27,17 @@ Set the type of pausing the debugger will use.
 * ***PAUSE_SINGLE*** "Suspend the thread the exception occurred in"
 
 * ***PAUSE_CONTINUE*** "No suspended threads, immediate continuation" 
+
+```c
+void Dbg::SetExceptionMode(BOOLEAN lExceptionMode)
+```
+
+Sets the exception mode, meaning that breakpoints will have the configurations set by the specified mode.
+*Constants* ***>***
+ 
+* ***IMMEDIATE_EXCEPTION*** "Exceptions that modify a specified virtual address and break at that location"
+
+* ***PAGE_EXCEPTION*** "Exceptions that modify the memory region page protections and cause an access violation and compare the exception address to the breakpoint address"
+
+* ***ACCESS_EXCEPTION*** "Modify the memory region page protections causing an access violation and compare if the data being accessed at the page is the data we specified in the breakpoint" 
+
